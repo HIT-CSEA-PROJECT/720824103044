@@ -21,3 +21,5 @@ See [`docs/WEEK4_PROGRESS.md`](CampusPulse-main/docs/WEEK4_PROGRESS.md) for the 
 The Flutter application source is in `CampusPulse-main/`. Follow `CampusPulse-main/README.md` for prerequisites, Firebase configuration, run commands, deployment notes, and security checks.
 
 **Important:** Firebase project configuration is not bundled. Configure your own Firebase project and deploy the supplied Firestore/Storage rules and indexes before testing cloud operations. This archive is a source snapshot; verify it on your development machine with Flutter and your Firebase project.
+
+![alt text](<Screenshot 2026-12-22 143935.png>)

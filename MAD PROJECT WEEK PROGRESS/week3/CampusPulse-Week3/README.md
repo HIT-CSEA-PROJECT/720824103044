@@ -67,3 +67,4 @@ service cloud.firestore {
 - Firebase configuration values are not included in this archive. Do not commit service-account private keys or other server credentials.
 - The app's Firebase integration cannot connect until the generated platform options are added and Email/Password sign-in is enabled in Firebase Console.
 - Flutter build/runtime verification must be completed after Firebase configuration on the development machine.
+![alt text](<Screenshot 2026-12-22 143851.png>) ![alt text](<Screenshot 2026-12-22 143916.png>)

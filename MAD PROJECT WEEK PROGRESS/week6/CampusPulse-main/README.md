@@ -26,3 +26,4 @@ Configure the Firebase project and deploy the public report page as described in
 
 ## Validation note
 This is a source snapshot. Run `flutter analyze`, `flutter test`, and test camera permission/scanning on a physical Android device. A successful build has not been verified in this environment.
+![alt text](<Screenshot 2026-12-22 143959.png>)

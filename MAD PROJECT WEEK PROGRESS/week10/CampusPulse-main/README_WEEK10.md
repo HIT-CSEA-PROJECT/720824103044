@@ -52,3 +52,4 @@ flutter build apk --release
 
 ## Week 10 outcome
 The project source and documentation are organized as a consolidated final-review snapshot, with repeatable validation commands and a practical QA checklist. Do not describe the app as production-tested until the listed checks have actually passed.
+![alt text](<Screenshot 2026-12-22 143959.png>) ![alt text](<Screenshot 2026-12-22 143851.png>) ![alt text](<Screenshot 2026-12-22 143916.png>) ![alt text](<Screenshot 2026-12-22 143935.png>)

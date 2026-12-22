@@ -16,3 +16,4 @@ The Flutter source is in `CampusPulse-main/`. Configure the Firebase project and
 
 ## Validation
 This is a source snapshot. Run `flutter pub get`, `flutter analyze`, and `flutter test` locally. A successful Android build has not been verified in this environment.
+![alt text](<Gemini_Generated_Image (7).png>)

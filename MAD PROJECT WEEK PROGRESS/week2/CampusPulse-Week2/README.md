@@ -23,4 +23,4 @@ flutter run
 ```
 
 ### Week 2 evidence
-Capture screenshots of the home screen, login screen, registration screen, and validation messages for the weekly progress submission.
+![alt text](Gemini_Generated_Image.png) ![alt text](Gemini_Generated_Image_3dd8d178a8338414.png) ![alt text](Gemini_Generated_Image_08f6e8cca6c8b2f3.png)
