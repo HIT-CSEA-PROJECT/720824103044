@@ -219,6 +219,7 @@ flutter run
 ```
 
 ### OUTPUT
+![alt text](image-2.png)
 
 - The application displays two text fields: **Item name** and **Found/Lost location**.
 - Enter the item name and location.

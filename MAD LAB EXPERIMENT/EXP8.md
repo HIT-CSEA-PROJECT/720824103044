@@ -171,6 +171,8 @@ Add this permission inside `android/app/src/main/AndroidManifest.xml`, before th
 
 ## OUTPUT
 
+![alt text](image-7.png)
+
 1. The application displays the CampusPulse RSS News screen.
 2. The application retrieves news articles from the BBC Technology RSS feed.
 3. A loading indicator appears while retrieving news.

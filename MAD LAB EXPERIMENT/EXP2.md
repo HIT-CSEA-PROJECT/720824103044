@@ -163,6 +163,7 @@ flutter run
 ```
 
 ### OUTPUT
+![alt text](image-1.png)
 
 **1. Campus Services Screen**
 

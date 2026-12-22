@@ -239,6 +239,15 @@ flutter run
 
 ## OUTPUT
 
+![alt text](image-9.png)
+
+![alt text](image-10.png)
+
+![alt text](image-11.png)
+
+![alt text](image-12.png)
+
+
 The CampusPulse application contains the following screens and functionalities:
 
 1. Login screen.

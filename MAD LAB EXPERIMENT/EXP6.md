@@ -117,6 +117,8 @@ flutter run
 
 ## OUTPUT
 
+![alt text](image-5.png)
+
 1. The application displays the Message Alert screen.
 2. A **Simulate incoming message** button appears.
 3. When the button is pressed, a sample message notification is generated.

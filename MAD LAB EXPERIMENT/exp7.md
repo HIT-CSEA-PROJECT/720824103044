@@ -172,6 +172,8 @@ flutter run
 
 ## OUTPUT
 
+![alt text](image-6.png)
+
 1. The application displays the CampusPulse GPS screen.
 2. Click the **Get current location** button.
 3. The application checks GPS services and location permission.

@@ -213,7 +213,7 @@ flutter run
 | Password | 123456 |
 
 ### OUTPUT
-
+![alt text](image.png)
 **Login Screen:**
 
 The application displays the CampusPulse login page with email and password fields and a LOGIN button.

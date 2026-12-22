@@ -132,6 +132,7 @@ flutter run
 ```
 
 ### OUTPUT
+![alt text](image-3.png)
 
 - The application displays the title **Multi-threading / Isolate**.
 - A memory icon and calculation message are displayed.

@@ -117,6 +117,8 @@ flutter run
 
 ## OUTPUT
 
+![alt text](image-4.png)
+
 1. The application displays the Notification Manager screen.
 2. A **Show Notification** button is displayed.
 3. When the button is pressed, a local notification is generated.

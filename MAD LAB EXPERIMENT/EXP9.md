@@ -163,6 +163,8 @@ flutter run
 
 ## OUTPUT
 
+![alt text](image-8.png)
+
 1. The application displays the **Send an Email** screen.
 2. Recipient email, subject, and message fields are displayed.
 3. Enter the required email details.
